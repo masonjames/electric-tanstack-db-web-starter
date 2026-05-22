@@ -1,0 +1,38 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# generated build/runtime artifacts
+.output
+.nitro
+.tanstack
+.vinxi
+dist
+dist-ssr
+build
+coverage
+.turbo
+.cache
+.next
+
+# local env and logs
+.env
+.env.*
+!.env.example
+*.local
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local dev files
+Caddyfile
+count.txt
+CLAUDE.md
+.claude
+
+# OS / editor
+.DS_Store
+.idea
+.vscode
