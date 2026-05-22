@@ -39,7 +39,17 @@ The workflow publishes stable pin-friendly tags:
 - `vX.Y.Z` when a release tag is pushed
 - `main` / `latest` for moving branch/default-branch references
 
-For the catalog blueprint, prefer a pushed `sha-<git-sha>` tag or the resolved GHCR digest.
+For the catalog blueprint, use the pinned release image:
+
+```text
+ghcr.io/masonjames/electric-tanstack-db-web-starter:v0.1.0@sha256:8902a42134cd4bee3a9d45a42803302334c867bdfdedb26f00953333cad8b04a
+```
+
+The pushed source revision is also available as:
+
+```text
+ghcr.io/masonjames/electric-tanstack-db-web-starter:sha-a5ca946@sha256:2896c25bafae0664a67a44e13932b382a71cb0becf29079679f2c078890cdc0f
+```
 
 Electric sync image pin verified from the upstream Electric repo release metadata and Docker manifest:
 

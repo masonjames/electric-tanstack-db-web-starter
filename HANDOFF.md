@@ -14,18 +14,17 @@ Target image repository:
 ghcr.io/masonjames/electric-tanstack-db-web-starter
 ```
 
-Pending publish command after pushing this repo to GitHub:
+Published image references:
 
-```sh
-git tag v0.1.0
-git push origin main v0.1.0
-# or manually run the "Build and publish Docker image" workflow
+```text
+ghcr.io/masonjames/electric-tanstack-db-web-starter:v0.1.0@sha256:8902a42134cd4bee3a9d45a42803302334c867bdfdedb26f00953333cad8b04a
+ghcr.io/masonjames/electric-tanstack-db-web-starter:sha-a5ca946@sha256:2896c25bafae0664a67a44e13932b382a71cb0becf29079679f2c078890cdc0f
 ```
 
-Pin the Dokploy blueprint to the resulting `sha-<git-sha>` tag or resolved GHCR digest, e.g.:
+For the Dokploy catalog blueprint, prefer the immutable release digest:
 
-```sh
-docker buildx imagetools inspect ghcr.io/masonjames/electric-tanstack-db-web-starter:sha-<shortsha>
+```text
+ghcr.io/masonjames/electric-tanstack-db-web-starter:v0.1.0@sha256:8902a42134cd4bee3a9d45a42803302334c867bdfdedb26f00953333cad8b04a
 ```
 
 ## Verified listen port
@@ -65,7 +64,5 @@ Optional Electric Cloud/source auth uses `ELECTRIC_SOURCE_ID` and `ELECTRIC_SECR
 
 ## Remaining blockers before catalog blueprint creation
 
-1. Push this standalone repo to `github.com/masonjames/electric-tanstack-db-web-starter` and publish GHCR image.
-2. Resolve and record the app image digest from GHCR.
-3. Decide whether the Dokploy blueprint should run `pnpm migrate` as a one-off/entrypoint step or require an operator migration step before first app start.
-4. Catalog blueprint work remains out of scope for this deliverable.
+1. Decide whether the Dokploy blueprint should run `pnpm migrate` as a one-off/entrypoint step or require an operator migration step before first app start.
+2. Catalog blueprint work remains out of scope for this deliverable.
